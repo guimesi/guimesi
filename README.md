@@ -19,7 +19,7 @@ I'm a **Data Scientist and ML Engineer** based in São Paulo, Brazil. I build co
   </tr>
   <tr>
     <td width="24%"><a href="https://guimesi.github.io/lab/orbit/index.html?lang=en#lab"><img src="https://raw.githubusercontent.com/guimesi/guimesi.github.io/main/lab/orbit/luna.png" width="175" alt="Open the Orbit demo"></a></td>
-    <td><strong>Orbit</strong> · <a href="https://guimesi.github.io/lab/orbit/index.html?lang=en#lab">Search the archive</a> · <a href="https://github.com/guimesi/orbit">Code</a><br>Is the rover’s range 52 km or 38 km? Compare BM25, vector and hybrid search to find the estimate and the test result in a fictional lunar archive.</td>
+    <td><strong>Orbit</strong> · <a href="https://guimesi.github.io/lab/orbit/index.html?lang=en#lab">Search the archive</a> · <a href="https://github.com/guimesi/orbit">Code</a><br>Select <em>Rover range</em> and uncheck <em>Current revisions only</em>. Why does hybrid search now cite a 52 km estimate over the 38 km test result?</td>
   </tr>
 </table>
 
